@@ -1,0 +1,32 @@
+[project]
+name = "day3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sidhant singh", email = "Sidhantsingh0110@gmail.com" }
+]
+requires-python = ">=3.11"
+<<<<<<< HEAD
+dependencies = []
+=======
+dependencies = [
+    "groq>=1.7.0",
+    "python-dotenv>=1.2.4",
+]
+>>>>>>> 38e5ff3 (day4: json and pydantic)
+
+[project.scripts]
+day3 = "day3:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+<<<<<<< HEAD
+=======
+
+[tool.uv.workspace]
+members = [
+    "venv",
+]
+>>>>>>> 38e5ff3 (day4: json and pydantic)
